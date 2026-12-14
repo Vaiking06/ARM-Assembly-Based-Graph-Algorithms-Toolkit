@@ -71,7 +71,7 @@ IMT2023566_ARM_Final_Project/
 │       ├── dijkstra_view.py
 │       └── graph_layout.py
 │
-├── IMT2023566_ARM_Graph_Algorithms_Toolkit.pdf
+├── ARM_Graph_Algorithms_Toolkit_Final_Report
 └── README.md
 ```
 
@@ -272,7 +272,7 @@ python main.py
 
 ## Project report
 
-The accompanying PDF report, `IMT2023566_ARM_Graph_Algorithms_Toolkit.pdf`, describes the design, implementation, memory organization, algorithms, UVSOCK communication, and visualization.
+The accompanying PDF report, [ARM_Graph_Algorithms_Toolkit_Final_Report.pdf](ARM_Graph_Algorithms_Toolkit_Final_Report.pdf), describes the design, implementation, memory organization, algorithms, UVSOCK communication, and visualization.
 
 ## License
 
