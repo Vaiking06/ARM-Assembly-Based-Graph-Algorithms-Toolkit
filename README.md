@@ -276,4 +276,4 @@ The accompanying PDF report, `IMT2023566_ARM_Graph_Algorithms_Toolkit.pdf`, desc
 
 ## License
 
-No open-source license is currently specified. Unless a license is added to this repository, the source code remains subject to the default copyright rules; users should not assume that it is licensed for reuse or redistribution.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
