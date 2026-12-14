@@ -19,6 +19,30 @@ The algorithms execute in ARM assembly inside the **Keil µVision Cortex-M4 simu
   - Connects to Keil through the UVSC interface.
   - Reads the ARM program's memory while the simulator is stopped.
 
+## Demo captures
+
+The `Demo_Captures/` folder contains screenshots of the GUI during execution and after completion. These demonstrate the Python visualisation reading algorithm state from the Keil Cortex-M4 simulator.
+
+### BFS maze pathfinding
+
+**Live execution — visited cells**
+
+![BFS maze pathfinding during execution](Demo_Captures/BFS_Run_Progress.webp)
+
+**Completed run — reconstructed shortest path**
+
+![BFS maze pathfinding after completion](Demo_Captures/BFS_Run_Complete.webp)
+
+### Dijkstra shortest path
+
+**Live execution — vertex selection and tentative distances**
+
+![Dijkstra execution in progress](Demo_Captures/Dijkstra_Run_Progress.webp)
+
+**Completed run — shortest path highlighted**
+
+![Dijkstra completed shortest path](Demo_Captures/Dijkstra_Run_Complete.webp)
+
 ## Repository structure
 
 ```text
