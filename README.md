@@ -27,21 +27,21 @@ The `Demo_Captures/` folder contains screenshots of the GUI during execution and
 
 **Live execution — visited cells**
 
-![BFS maze pathfinding during execution](Demo_Captures/BFS_Run_Progress.webp)
+![BFS maze pathfinding during execution](Demo_Captures/BFS_Run_Progress.png)
 
 **Completed run — reconstructed shortest path**
 
-![BFS maze pathfinding after completion](Demo_Captures/BFS_Run_Complete.webp)
+![BFS maze pathfinding after completion](Demo_Captures/BFS_Run_Complete.png)
 
 ### Dijkstra shortest path
 
 **Live execution — vertex selection and tentative distances**
 
-![Dijkstra execution in progress](Demo_Captures/Dijkstra_Run_Progress.webp)
+![Dijkstra execution in progress](Demo_Captures/Dijkstra_Run_Progress.png)
 
 **Completed run — shortest path highlighted**
 
-![Dijkstra completed shortest path](Demo_Captures/Dijkstra_Run_Complete.webp)
+![Dijkstra completed shortest path](Demo_Captures/Dijkstra_Run_Complete.png)
 
 ## Repository structure
 
