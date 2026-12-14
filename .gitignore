@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Keil generated build files
+Objects/
+Listings/
+
+# Keil user-specific settings
+*.uvguix.*
+*.uvoptx
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
