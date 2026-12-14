@@ -1,0 +1,12 @@
+--cpu=Cortex-M4.fp.sp
+".\objects\graphmemory.o"
+".\objects\main.o"
+".\objects\dijkstra.o"
+".\objects\bfstestcases.o"
+".\objects\dijkstratestcases.o"
+".\objects\startup_armcm4.o"
+".\objects\system_armcm4.o"
+--strict --scatter ".\RTE\Device\ARMCM4\ARMCM4_ac6.sct"
+--entry Reset_Handler --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\Graph_Toolkit.map" -o .\Objects\Graph_Toolkit.axf
